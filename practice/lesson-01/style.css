@@ -1,0 +1,5 @@
+/* External Stylesheet (External has lowest specificity compared to Internal and Inline Styles) */
+
+h1{
+    color: darkblue;
+}
