@@ -1,0 +1,24 @@
+h1{
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+    text-decoration: underline 3px red;
+    text-align: center;
+    text-decoration-skip-ink: auto;
+    /* text-decoration-line: underline;
+    text-decoration-thickness: 5px;
+    text-decoration-color: red;
+    text-decoration-style: double; */
+}
+
+/* Font weights
+900 = black
+700 = bold
+400 = normal */
+
+p{
+    font-size: 20px;
+    font-style: italic;
+    line-height: 1.5;
+}
