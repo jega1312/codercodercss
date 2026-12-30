@@ -1,0 +1,11 @@
+h1{
+    color: blue;
+    color: #0000ff;
+    color: rgb(0, 0, 255);
+    color: hsl(240, 100%, 50%);
+    color: oklch(45.203% 0.3133 264.073);
+}
+
+p{
+    background-color: hsl(274, 86%, 73%);
+}
